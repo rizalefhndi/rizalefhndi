@@ -74,7 +74,7 @@
       <img src="https://streak-stats.demolab.com?user=rizalefhndi&theme=react&hide_border=false&date_format=M%20j%5B,%20Y%5D&mode=daily&card_height=200" alt="GitHub Streak" />
     </td>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=rizalefhndi&theme=react&hide_title=false&layout=compact&langs_count=6&card_width=420" alt="Top Languages" />
+      <img src="https://github-readme-stats-eight-virid-74.vercel.app/api/top-langs?username=rizalefhndi&theme=react&layout=compact&langs_count=6" alt="Top Languages" />
     </td>
   </tr>
 </table>
