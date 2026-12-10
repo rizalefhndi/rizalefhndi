@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="mailto:fendikrama56@gmail.com"><img src="https://img.shields.io/badge/Email-fendikrama56%40gmail.com-1c1917?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://rizalefhndi.dev" target="_blank"><img src="https://img.shields.io/badge/Portfolio-rizalefhndi.dev-1c1917?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
+  <a href="https://rizalefhndi.my.id" target="_blank"><img src="https://img.shields.io/badge/Portfolio-rizalefhndi.my.id-1c1917?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/mochrizalefendi" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Rizal%20Efendi-1c1917?style=for-the-badge&logo=linkedin&logoColor=0ea5e9"/></a>
 
 </p>
@@ -20,7 +20,7 @@
 
 - 🌍 Based in **Surabaya, Indonesia**  
 - 🚀 Currently at **[Maxxima Innovative Engineering](https://maxxima-technology.com/)**  
-- 🌱 Learning **Next.js**  
+- 🌱 Learning **Rust**  
 - 🤝 Open to collaboration — *Let's build something great together!*
 
 ---
